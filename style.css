@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0d1117;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.card {
+  background-color: #161b22;
+  padding: 50px 80px;
+  border-radius: 30px;
+  text-align: center;
+  border: 2px solid #00d4ff;
+  box-shadow: 0 0 40px rgba(0, 212, 255, 0.3);
+}
+
+.mercy-logo {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 25px;
+  filter: drop-shadow(0 0 8px white);
+}
+
+.teks-atas {
+  color: #ffffff;
+  font-size: 24px;
+  margin-bottom: 15px;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.teks-jam {
+  color: #00ffff;
+  font-size: 90px;
+  font-weight: bold;
+  text-shadow: 0 0 20px rgba(0, 255, 255, 0.7);
+}
